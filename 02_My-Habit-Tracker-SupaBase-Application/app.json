@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "My Habit Tracker",
+    "slug": "my-habit-tracker",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.riyaz.myhabittracker"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1c022d"
+      },
+      "package": "com.riyaz.myhabittracker",
+      "versionCode": 3,
+      "permissions": ["RECEIVE_BOOT_COMPLETED", "VIBRATE", "USE_EXACT_ALARM"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#7c3aed",
+          "androidMode": "default",
+          "androidCollapsedTitle": "Habit Tracker Reminders"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1c022d"
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-status-bar",
+      "expo-splash-screen"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a684cbfd-cfeb-456c-be4d-3cd17ad174d8"
+      }
+    }
+  },
+  "name": "main"
+}

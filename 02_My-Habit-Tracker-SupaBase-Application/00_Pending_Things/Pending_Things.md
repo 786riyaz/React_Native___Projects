@@ -1,0 +1,4 @@
+Whole APK :: I have some UI related isseus After installing the APK in the mobile.
+The application height covers the mobile top area as well so the battery percentage, time, network and other icons are not properly visible and colliding with sign out and theme button.
+
+Month View Page :: currently we can scroll each activity horizontally separately. but i want a toggle button on the top "sync scrolling" or symbol for this. using this button user can scroll all the activies together to get more idea of tasks. and he can disable this feature whenever he want and make the sync scrolling enable by default.

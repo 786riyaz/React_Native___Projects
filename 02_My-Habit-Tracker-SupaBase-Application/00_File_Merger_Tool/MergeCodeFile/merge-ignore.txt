@@ -1,0 +1,43 @@
+=============================================================
+Development Packages :::
+node_modules
+.git
+.next
+dist
+build
+=============================================================
+Documentations ::: 
+00_UT
+=============================================================
+Uploaded Images and Other Images :::
+icons
+=============================================================
+Development Files ::: 
+III_package.json
+package-lock.json
+=============================================================
+Merge Files ::: 
+00_File_Merger_Tool
+merge-ignore.txt
+mergeFiles.js
+=============================================================
+Generally Ignoring
+00_Old_Versions
+.gitignore
+eslint.config.mjs
+next-env.d.ts
+next.config.ts
+postcss.config.mjs
+tsconfig.json
+.env.local
+.env
+=============================================================
+00_Pending_Things
+00_Riyaz_Notes
+=============================================================
+.expo
+.vscode
+000_APK_Files
+00_File_Merger_Tool
+assets
+
