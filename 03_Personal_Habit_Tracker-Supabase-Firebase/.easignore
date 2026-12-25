@@ -1,0 +1,22 @@
+# dependencies and build output
+node_modules/
+.expo/
+dist/
+web-build/
+/android/
+/ios/
+*.log
+.DS_Store
+
+
+# keys, certificates and credentials
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+credentials.json
+GoogleService-Info.plist
+google-service-account*.json
